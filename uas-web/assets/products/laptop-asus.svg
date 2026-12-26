@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="16" x2="439" y2="305" gradientUnits="userSpaceOnUse"><stop stop-color="#EEF2FF"/><stop offset="1" stop-color="#DDEAFE"/></linearGradient>
+    <linearGradient id="screen" x1="114" y1="49" x2="344" y2="207" gradientUnits="userSpaceOnUse"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#4338CA"/></linearGradient>
+    <linearGradient id="base" x1="82" y1="218" x2="400" y2="270" gradientUnits="userSpaceOnUse"><stop stop-color="#64748B"/><stop offset=".5" stop-color="#E2E8F0"/><stop offset="1" stop-color="#64748B"/></linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="385" cy="56" r="78" fill="#fff" fill-opacity=".38"/>
+  <ellipse cx="240" cy="270" rx="171" ry="15" fill="#475569" fill-opacity=".16"/>
+  <rect x="100" y="35" width="280" height="190" rx="13" fill="#334155"/>
+  <rect x="111" y="46" width="258" height="168" rx="5" fill="url(#screen)"/>
+  <path d="M111 178c58-69 87-83 129-49 42 34 61 16 129-54v139H111v-36Z" fill="#CFFAFE" fill-opacity=".5"/>
+  <path d="M111 193c52-53 88-70 128-44 48 31 84-5 130-46v111H111v-21Z" fill="#1E3A8A" fill-opacity=".45"/>
+  <circle cx="240" cy="40" r="2" fill="#94A3B8"/>
+  <path d="m69 233 31-17h280l31 17c3 2 2 8-3 10l-43 17H115l-43-17c-5-2-6-8-3-10Z" fill="url(#base)"/>
+  <path d="M172 223h136l9 8H163l9-8Z" fill="#475569" fill-opacity=".65"/>
+  <path d="M214 247h52" stroke="#475569" stroke-linecap="round" stroke-width="3"/>
+  <path d="M121 234h238m-223 7h208m-190 6h172" stroke="#94A3B8" stroke-opacity=".7" stroke-width="1.5"/>
+  <text x="240" y="199" fill="#fff" fill-opacity=".8" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="2">ASUS</text>
+</svg>
